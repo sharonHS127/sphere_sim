@@ -17,7 +17,7 @@ The stereo mix is treated as a single source. It is encoded into first-order Amb
 - **Acoustic perspective:** The original stereo mix influences the perceived listening position. Official mixes are close-miked, so it can feel as though you are sitting right next to the drum kit. That is exciting and punchy, but it does not reflect the perspective of a large spherical venue. Because the whole mix is processed as one source, individual instruments cannot be moved farther away.
 - **Current effect:** Guitars and vocals can be heard echoing and reflecting off distant surfaces across a vast dome.
 - **No height channels:** Currently tailored to standard surround layouts, without dedicated overhead (Atmos) height channels. (Tested using Metallica's "One" and Tool's "Jambi".)
-- **`spk_viz`(https://github.com/sharonHS127/spk_viz) integration:** For those without a full 7.1 home theater at hand, the companion project `spk_viz` can import the original stereo track or the 7.1 output of `sphere_sim` and render a top-down animated preview of how the audio is distributed across the speakers.
+- **[spk_viz](https://github.com/sharonHS127/spk_viz) integration:** For those without a full 7.1 home theater at hand, the companion project `spk_viz` can import the original stereo track or the 7.1 output of `sphere_sim` and render a top-down animated preview of how the audio is distributed across the speakers.
 
 ### Version 2: Source separation and object-based rendering (`separate_stems.py` + `sphere_objects.py`)
 
